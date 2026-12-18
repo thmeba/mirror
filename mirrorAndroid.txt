@@ -1,0 +1,16 @@
+# mirror.apk的android程序
+镜子Android应用
+
+## 开发环境与基础要求
+- IDE：Android Studio
+- 语言：kotlin
+- 环境：Java 21（Android 7+）
+- 构建：Gradle 8.11.1
+- SDK 路径：
+- 主题：DayNight 随系统自动切换，可以指定
+- 响应式：支持横竖屏、自适应布局（ConstraintLayout + 资源限定）
+- 多语言：提供中文、英文资源，下拉框选择指定语言
+- 选择合适图标并下载使用
+- 申请需要权限
+
+可以使用前后的照相机当作镜子使用，可以放大图像，标准的安卓应用
